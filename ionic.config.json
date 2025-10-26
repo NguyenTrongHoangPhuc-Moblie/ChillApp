@@ -1,0 +1,7 @@
+{
+  "name": "chillApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
